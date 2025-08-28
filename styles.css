@@ -1,0 +1,41 @@
+.eew {
+    text-align: center;
+    background-color: azure;
+    text-shadow: none;
+    font-size: larger;
+}
+
+.image {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.spis {
+    text-align: left;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+footer {
+    background-color: grey;
+    text-decoration: brown;
+}
+
+main {
+    background-image: url(1675328317_bogatyr-club-p-neitralnii-fon-dlya-saita-foni-3.jpg);
+    border-radius: 7px;
+    max-width: 1500px;
+    margin: 10px auto;
+    padding: 20px;
+}
+
+footer {
+    text-align: right;
+    text-overflow: unset;
+    border-radius: 7px;
+    max-width: 1500px;
+    margin: 10px auto;
+    padding: 20px;
+}
